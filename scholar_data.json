@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-10-26",
+  "as_of": "2026-11-02",
   "source": "Google Scholar (https://bit.ly/khanam)",
   "metrics": {
-    "citations": 3853,
-    "citations_since_2021": 1680,
-    "hindex": 30,
+    "citations": 3859,
+    "citations_since_2021": 1686,
+    "hindex": 31,
     "i10": 49,
     "publications": "90+",
     "patents": 3,
@@ -62,7 +62,7 @@
       246,
       312,
       321,
-      184
+      190
     ]
   },
   "publications_by_year": {
@@ -123,9 +123,9 @@
     "venom-tft": 459,
     "wes-bigdata": 296,
     "antimic": 259,
-    "flua-conserved": 254,
+    "flua-conserved": 255,
     "dengue-cytokine": 239,
-    "encyclopedia": 237,
+    "encyclopedia": 238,
     "multipred": 193,
     "dengue-conservation": 139
   }
