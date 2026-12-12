@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-11-02",
+  "as_of": "2026-12-12",
   "source": "Google Scholar (https://bit.ly/khanam)",
   "metrics": {
-    "citations": 3859,
-    "citations_since_2021": 1686,
-    "hindex": 31,
+    "citations": 3904,
+    "citations_since_2021": 1733,
+    "hindex": 30,
     "i10": 49,
     "publications": "90+",
     "patents": 3,
@@ -45,24 +45,24 @@
       76,
       70,
       91,
-      101,
+      100,
       126,
-      136,
+      135,
       142,
-      158,
+      159,
       149,
       166,
-      152,
-      150,
+      151,
+      151,
       134,
       170,
-      244,
-      317,
+      243,
+      316,
       299,
-      246,
-      312,
-      321,
-      190
+      245,
+      311,
+      323,
+      236
     ]
   },
   "publications_by_year": {
@@ -120,13 +120,13 @@
     ]
   },
   "selected_works": {
-    "venom-tft": 459,
+    "venom-tft": 460,
     "wes-bigdata": 296,
-    "antimic": 259,
+    "antimic": 258,
     "flua-conserved": 255,
-    "dengue-cytokine": 239,
-    "encyclopedia": 238,
+    "dengue-cytokine": 240,
+    "encyclopedia": 344,
     "multipred": 193,
-    "dengue-conservation": 139
+    "dengue-conservation": 145
   }
 }
