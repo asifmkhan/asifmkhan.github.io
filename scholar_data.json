@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-15",
   "source": "Google Scholar (https://bit.ly/khanam)",
   "metrics": {
     "citations": 3904,
-    "citations_since_2021": 1733,
+    "citations_since_2021": 1732,
     "hindex": 30,
     "i10": 49,
     "publications": "90+",
@@ -52,15 +52,15 @@
       159,
       149,
       166,
-      151,
+      152,
       151,
       134,
       170,
       243,
       316,
       299,
-      245,
-      311,
+      246,
+      309,
       323,
       236
     ]
@@ -121,8 +121,8 @@
   },
   "selected_works": {
     "venom-tft": 460,
-    "wes-bigdata": 296,
-    "antimic": 258,
+    "wes-bigdata": 295,
+    "antimic": 259,
     "flua-conserved": 255,
     "dengue-cytokine": 240,
     "encyclopedia": 344,
